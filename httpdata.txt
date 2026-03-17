@@ -1,0 +1,888 @@
+[User=TCP, App=Rave.exe *64, IP=104.18.1.22:443]
+GET /three-globe/example/img/earth-water.png HTTP/1.1
+Host: unpkg.com
+Connection: keep-alive
+Origin: file://
+sec-ch-ua-platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: image
+Accept-Language: en-US
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 302 Found
+	Date: Fri, 13 Mar 2026 10:53:39 GMT
+	Content-Type: text/plain;charset=UTF-8
+	Connection: keep-alive
+	Location: /three-globe@2.45.0/example/img/earth-water.png
+	Access-Control-Allow-Origin: *
+	Cache-Control: public, max-age=60, s-maxage=300
+	Cross-Origin-Resource-Policy: cross-origin
+	Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+	X-Content-Type-Options: nosniff
+	Server: cloudflare
+	CF-RAY: 9dba7efa1921353e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 62
+
+[User=TCP, App=Rave.exe *64, IP=208.95.112.1:80]
+GET /json HTTP/1.1
+Accept: application/json, text/plain, */*
+User-Agent: axios/1.7.4
+Host: ip-api.com
+Connection: keep-alive
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:38 GMT
+	Content-Type: application/json; charset=utf-8
+	Access-Control-Allow-Origin: *
+	X-Ttl: 60
+	X-Rl: 44
+	Content-Length: 332
+
+[User=TCP, App=Rave.exe *64, IP=172.67.68.55:443]
+GET /emojis/mappings.json HTTP/1.1
+Host: emoji.cdn.wemesh.com
+Connection: keep-alive
+sec-ch-ua-platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+Accept: */*
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Accept-Language: en-US
+If-Modified-Since: Thu, 27 Nov 2025 01:11:47 GMT
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 304 Not Modified
+	Date: Fri, 13 Mar 2026 10:53:38 GMT
+	Connection: keep-alive
+	Server: cloudflare
+	last-modified: Thu, 27 Nov 2025 01:11:47 GMT
+	Age: 9192974
+	x-bz-file-name: emojis/mappings.json
+	x-bz-file-id: 4_z143cf17ffc6c2dfa8c420011_f1099728f245e1524_d20240117_m010949_c004_v0402001_t0008_u01705453789399
+	x-bz-content-sha1: acc259e7e3175842cdcbb6d94f258f1709f42239
+	X-Bz-Upload-Timestamp: 1705453789399
+	Strict-Transport-Security: max-age=63072000
+	x-bz-info-src_last_modified_millis: 1705453769605
+	Cache-Control: max-age=3600
+	cf-cache-status: HIT
+	Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4QQGTMyiT8sU91mIPmOg6XSVToeRMrHnvHyBeYKQJQmsO8YvMcPMIIxb9nTrHNY6vzcWuiqXzlYetAWoILT9GZ2EkA2ilcpfB4v3i8X0qcAjbpU%3D"}]}
+	Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+	CF-RAY: 9dba7efc1c3e4e4e-KWI
+	alt-svc: h3=":443"; ma=86400
+
+[User=TCP, App=Rave.exe *64, IP=104.21.4.48:443]
+GET / HTTP/1.1
+Connection: Upgrade
+Upgrade: websocket
+Host: twellows.com
+Sec-WebSocket-Version: 13
+Sec-WebSocket-Key: MTMtMTc3MzM5OTIxNzEwMQ==
+User-Agent: NodeJS/v22.21.1
+Sec-WebSocket-Extensions: permessage-deflate; client_max_window_bits
+
+	HTTP/1.1 101 Switching Protocols
+	Date: Fri, 13 Mar 2026 10:53:38 GMT
+	Connection: upgrade
+	Upgrade: websocket
+	Sec-WebSocket-Accept: TiQszjuRiL86iFPibko96Oe+x7I=
+	cf-cache-status: DYNAMIC
+	Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=MBtdGk%2Ba0o6DEKBFH8PwPhHFmrO%2FY6nOTeHkr%2Bj5tus%2BDrkmtaJEF0ggNhsJIS0j5QyuKq2h3vLmBl1IvjcQqvaSRzGPQfeIJ%2F3uFQ1quginHCPZxJfMw%2Fy1GV3C3Ws%3D"}],"group":"cf-nel","max_age":604800}
+	NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+	Server: cloudflare
+	CF-RAY: 9dba7efc9c97d60a-KWI
+	alt-svc: h3=":443"; ma=86400
+	server-timing: cfL4;desc="?proto=TCP&rtt=74396&min_rtt=68198&rtt_var=23659&sent=5&recv=6&lost=0&retrans=0&sent_bytes=3001&recv_bytes=922&delivery_rate=40470&cwnd=53&unsent_bytes=0&cid=3cb5b953b5e16dd5&ts=458&x=0"
+
+[User=TCP, App=Rave.exe *64, IP=208.95.112.2:443]
+GET /json?key=gNAdXYphnBHR5Oy HTTP/1.1
+Host: pro.ip-api.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Access-Control-Allow-Origin: *
+	Content-Type: application/json; charset=utf-8
+	Date: Fri, 13 Mar 2026 10:53:40 GMT
+	Content-Length: 332
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+POST /auth/login HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: WazamRhtS2V4mLQNTnSjtgqE6IFRm+FLRzfQ47TnCOg=
+request-ts: 1773399220918
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+Content-Length: 501
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:41 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 27
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f0e0a5b072e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 531
+
+[User=TCP, App=Rave.exe *64, IP=172.67.68.55:443]
+GET /emojis/ar.json HTTP/1.1
+Host: emoji.cdn.wemesh.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+If-Modified-Since: Sat, 24 Jan 2026 11:45:32 GMT
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 304 Not Modified
+	Date: Fri, 13 Mar 2026 10:53:41 GMT
+	Connection: keep-alive
+	Server: cloudflare
+	last-modified: Sat, 24 Jan 2026 11:45:32 GMT
+	Age: 4144088
+	x-bz-file-name: emojis/ar.json
+	x-bz-file-id: 4_z143cf17ffc6c2dfa8c420011_f1181ec8de62c30e4_d20250905_m232455_c004_v0402012_t0047_u01757114695364
+	x-bz-content-sha1: 6d5057ea4bcb02662eb4d33964f030ba38d0cee5
+	X-Bz-Upload-Timestamp: 1757114695364
+	Strict-Transport-Security: max-age=63072000
+	x-bz-info-src_last_modified_millis: 1757114211663
+	Cache-Control: max-age=3600
+	cf-cache-status: HIT
+	Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lV4IX4yOSUtc8pLdV28eBzRj9%2B5AvueyGhHC6zLX%2FCN2Xi9QxO9Wll%2F0HmXIH9pt6ApiVGq85I9EOPUfFfX9VvMATqM0xBaMt%2BP7BbUTI3r3W80%3D"}]}
+	Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+	CF-RAY: 9dba7f0fffb34e4e-KWI
+	alt-svc: h3=":443"; ma=86400
+
+[User=TCP, App=Rave.exe *64, IP=172.67.68.55:443]
+GET /emojis/en.json HTTP/1.1
+Host: emoji.cdn.wemesh.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+If-Modified-Since: Sun, 22 Feb 2026 12:24:51 GMT
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 304 Not Modified
+	Date: Fri, 13 Mar 2026 10:53:41 GMT
+	Connection: keep-alive
+	Server: cloudflare
+	last-modified: Sun, 22 Feb 2026 12:24:51 GMT
+	Age: 1636129
+	x-bz-file-name: emojis/en.json
+	x-bz-file-id: 4_z143cf17ffc6c2dfa8c420011_f119fdc80150f8c05_d20240503_m181704_c004_v0402024_t0036_u01714760224780
+	x-bz-content-sha1: 6989981f7f01c59eb57c6b23ca50f011559f8321
+	X-Bz-Upload-Timestamp: 1714760224780
+	Strict-Transport-Security: max-age=63072000
+	x-bz-info-src_last_modified_millis: 1714759558500
+	Cache-Control: max-age=3600
+	cf-cache-status: HIT
+	Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uQZDUE66PmsWoeQDVQUAYcAfCLlH3sw2Pko%2Fx4c5shgEa38fs51raEa0kFme3I3mduABi61G8girkFWR6aSSyPdXpp97RgOAwpfjNAzeGIg%2Fuio%3D"}]}
+	Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+	CF-RAY: 9dba7f0ffb854e76-KWI
+	alt-svc: h3=":443"; ma=86400
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+GET /meshes/self?deviceId=ravedesktop-26af495e-e95d-42fc-82d7-1bdf36effa73&public=true&limit=60&lang=en HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: qmeQp8/clfBRRJe6+atCYTsFYqIUDaNihEI1Mv5u8eE=
+request-ts: 1773399221715
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 118
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f101c8a072e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 31218
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+GET /meshes/self?deviceId=ravedesktop-26af495e-e95d-42fc-82d7-1bdf36effa73&invited=true&limit=60&lang=en HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: kaxhF1ZvBE4jCR0iSfrMNdYoJObtHKW6cBxCdhxhF6M=
+request-ts: 1773399221716
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 112
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f121e584e76-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 26640
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+GET /meshes/self?deviceId=ravedesktop-26af495e-e95d-42fc-82d7-1bdf36effa73&local=true&limit=60&lang=en HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: kD2nFSts1aKgb9KZkJ6ZGqYfV07O33OGHSNb8BfMXDM=
+request-ts: 1773399221717
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 23
+	cf-cache-status: DYNAMIC
+	CF-RAY: 9dba7f129f33072e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 23
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+GET /meshes/self?deviceId=ravedesktop-26af495e-e95d-42fc-82d7-1bdf36effa73&friends=true&limit=60&lang=en HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: kD2nFSts1aKgb9KZkJ6ZGqYfV07O33OGHSNb8BfMXDM=
+request-ts: 1773399221717
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 22
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f149938072e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 822
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+GET /users/self/reactions HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: Q4FEyZcvnYcJT37cYB9NYCNBX+WqYn/PIj3XJHTiKnY=
+request-ts: 1773399221719
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 20
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f1499744e76-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 262
+
+[User=TCP, App=Rave.exe *64, IP=142.251.209.238:443]
+GET /?persist_app=1&app=desktop HTTP/1.1
+Host: www.youtube.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgCg%3D%3D; VISITOR_INFO1_LIVE=3l2QaZV0msI; VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; __Secure-ROLLOUT_TOKEN=COPB09mKupuHDRDT2LeWjJKTAxiXlvamuZyTAw%3D%3D
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Content-Type: text/html; charset=utf-8
+	X-Content-Type-Options: nosniff
+	Content-Security-Policy: script-src 'unsafe-eval' 'self' 'unsafe-inline' https://www.google.com https://apis.google.com https://ssl.gstatic.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://*.youtube.com https://*.google.com https://*.gstatic.com https://youtube.com https://www.youtube.com https://google.com https://*.doubleclick.net https://*.googleapis.com https://www.googleadservices.com https://tpc.googlesyndication.com https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://www-onepick-opensocial.googleusercontent.com;report-uri https://csp.withgoogle.com/csp/youtube_main/allowlist
+	Content-Security-Policy: require-trusted-types-for 'script'
+	Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+	Pragma: no-cache
+	Expires: Mon, 01 Jan 1990 00:00:00 GMT
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	X-Frame-Options: SAMEORIGIN
+	Strict-Transport-Security: max-age=31536000
+	Content-Security-Policy-Report-Only: report-uri https://csp.withgoogle.com/csp/youtube_main/strict;base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-c5QMUWOyJBoIxXARXydi9Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'
+	Origin-Trial: AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9
+	Origin-Trial: AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+	Origin-Trial: ApTXX1w2dkJZuuxlV9csQYg+9ZVXekg+mOu8mS9vb7/V2oeMLKqGC8blgR6ech+eqbhGAgLKPthyai7z89MdTAgAAACLeyJvcmlnaW4iOiJodHRwczovL3d3dy55b3V0dWJlLmNvbTo0NDMiLCJmZWF0dXJlIjoiRG9jdW1lbnRQb2xpY3lJbmNsdWRlSlNDYWxsU3RhY2tzSW5DcmFzaFJlcG9ydHMiLCJleHBpcnkiOjE3NDk1MTM2MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+	Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+	Report-To: {"group":"youtube_main","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube_main"}]}
+	Cross-Origin-Opener-Policy: same-origin-allow-popups; report-to="youtube_main"
+	Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version, Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+	Vary: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version, Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+	reporting-endpoints: default="/web-reports?context=eJwVzHtI1XccxnF_vdHEk57z-32_308xi8JaQXLiaJcNQlDZDiuwOaKIDCwvXeYVPZ50Sbvguq1VlrVqtRWstCyDgkDsQgSZpZkZrOzGAomYOBZRh9Zq3_3x4nn-eHiS7sar4TJn2meVzooZNc6n_bXO9nDEeXU84pzuijgjU6JOQVrUKX9S7_wSWDam_oNlY7qWJ1H_VxIF6T4GF_oYWeSjbIWP860-us76ePTMx5y6cTzPT-bigWTaOlPI706h2Rr9N4V5WX6ipX5iFX58UT8Ht_rJ-MnP-Bt-tjz1c3FagMSVAe78HCDhTICHrwN8G3LZMdfl0BKXR4UueWtcGhtdmqzcHS6XT7qkdriouy4Tn7s8jbkMhT3eL_TIK_B4VuXRXu2Rdcsju99j_h2PCTGPxLGKvFRF-2SFSlME5ypinyuSqhR7rO9rFMPfKHI2K75qVXBKceGc4spNRfieouWF4u0_ipDR5I_XJH-k-T2sKYpolh7QbLQuWR1HNLd_0wxaDac0xVc13d2aEauyV9N5W_PngKb9nqZiSNPyt2b4neZwnOETMUydYOhPNdRON2TONFxLN_QGDUdDhtzFhrYKw4lNhrPbDOGdBmevoWS_YcFhw5l2w_A5w-g1w9rrhoQeQ1-f4d2AYfegoceqvm_o_N-Q3Tw2NI8atr42NL0xvLR0nLAT4Wi80JsgvPSELUYoSRWWThJypgjxHwo_pAuxbKE5T0hcJPzxhbCrWEhbK8y0vrSOWbEy-1Mu1FcLm6wrdcJNq3y9sKHBfjfa_rXQ-p0wYGU1CbnbhLhmm1Zti5CxT5j9q9Bm_dghFPUI0VvC0APBG5d4_n5_X0Jg_-jjXaQFG6rqInVFpbPWlxYFV9dUVUaCpZUlweKadZF1xavKCzNDmfNCszMyZoU-LqwO_QdGXuW2"
+	document-policy: include-js-call-stacks-in-crash-reports
+	P3P: CP="This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=en for more info."
+	Content-Encoding: gzip
+	Server: ESF
+	X-XSS-Protection: 0
+	Set-Cookie: GPS=1; Domain=.youtube.com; Expires=Fri, 13-Mar-2026 11:23:42 GMT; Path=/; Secure; HttpOnly
+	Set-Cookie: PREF=app=desktop; Domain=.youtube.com; Expires=Wed, 11-Nov-2026 22:46:42 GMT; Path=/; Secure
+	Set-Cookie: YSC=H2yCyQkhP2s; Domain=.youtube.com; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+	Set-Cookie: __Secure-YEC=; Domain=.youtube.com; Expires=Sat, 17-Jun-2023 10:53:42 GMT; Path=/; Secure; HttpOnly; SameSite=lax
+	Set-Cookie: VISITOR_INFO1_LIVE=3l2QaZV0msI; Domain=.youtube.com; Expires=Wed, 09-Sep-2026 10:53:42 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+	Set-Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; Domain=.youtube.com; Expires=Wed, 09-Sep-2026 10:53:42 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+	Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+	Content-Length: 237466
+
+[User=TCP, App=Rave.exe *64, IP=142.251.209.238:443]
+GET /sw.js_data HTTP/1.1
+Host: www.youtube.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgCg%3D%3D; VISITOR_INFO1_LIVE=3l2QaZV0msI; VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; __Secure-ROLLOUT_TOKEN=COPB09mKupuHDRDT2LeWjJKTAxiXlvamuZyTAw%3D%3D
+Origin: https://www.youtube.com
+Referrer: https://www.youtube.com/
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Content-Type: application/json; charset=utf-8
+	X-Content-Type-Options: nosniff
+	Content-Security-Policy: script-src 'unsafe-eval' 'self' 'unsafe-inline' https://www.google.com https://apis.google.com https://ssl.gstatic.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://*.youtube.com https://*.google.com https://*.gstatic.com https://youtube.com https://www.youtube.com https://google.com https://*.doubleclick.net https://*.googleapis.com https://www.googleadservices.com https://tpc.googlesyndication.com https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://www-onepick-opensocial.googleusercontent.com;report-uri https://csp.withgoogle.com/csp/youtube_main/allowlist
+	Content-Security-Policy: require-trusted-types-for 'script'
+	Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+	Pragma: no-cache
+	Expires: Mon, 01 Jan 1990 00:00:00 GMT
+	Date: Fri, 13 Mar 2026 10:53:42 GMT
+	Content-Disposition: attachment; filename="response.bin"; filename*=UTF-8''response.bin
+	Strict-Transport-Security: max-age=31536000
+	X-Frame-Options: SAMEORIGIN
+	Origin-Trial: AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9
+	Origin-Trial: AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+	Origin-Trial: ApTXX1w2dkJZuuxlV9csQYg+9ZVXekg+mOu8mS9vb7/V2oeMLKqGC8blgR6ech+eqbhGAgLKPthyai7z89MdTAgAAACLeyJvcmlnaW4iOiJodHRwczovL3d3dy55b3V0dWJlLmNvbTo0NDMiLCJmZWF0dXJlIjoiRG9jdW1lbnRQb2xpY3lJbmNsdWRlSlNDYWxsU3RhY2tzSW5DcmFzaFJlcG9ydHMiLCJleHBpcnkiOjE3NDk1MTM2MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+	Cross-Origin-Opener-Policy: same-origin; report-to="youtube_main"
+	Access-Control-Allow-Origin: https://www.youtube.com
+	Access-Control-Allow-Credentials: true
+	Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+	Report-To: {"group":"youtube_main","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube_main"}]}
+	Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version, Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+	Vary: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version, Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+	P3P: CP="This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=en for more info."
+	Content-Encoding: gzip
+	Server: ESF
+	X-XSS-Protection: 0
+	Set-Cookie: YSC=mPoLOrF9a1A; Domain=.youtube.com; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+	Set-Cookie: __Secure-YEC=; Domain=.youtube.com; Expires=Sat, 17-Jun-2023 10:53:42 GMT; Path=/; Secure; HttpOnly; SameSite=lax
+	Set-Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; Domain=.youtube.com; Expires=Wed, 09-Sep-2026 10:53:42 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+	Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+	Content-Length: 1123
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+GET /users/self/validateMe?deviceId=ravedesktop-26af495e-e95d-42fc-82d7-1bdf36effa73 HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: bq1VXbj80JP6ATQ3YSxIPWc9h/EHMCaGRC2hDgWBjvk=
+request-ts: 1773399223281
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:43 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 4
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f199e6a072e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 238
+
+[User=TCP, App=Rave.exe *64, IP=142.251.209.238:443]
+GET /iframe_api HTTP/1.1
+Host: www.youtube.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgCg%3D%3D; VISITOR_INFO1_LIVE=3l2QaZV0msI; VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; __Secure-ROLLOUT_TOKEN=COPB09mKupuHDRDT2LeWjJKTAxiXlvamuZyTAw%3D%3D; YSC=mPoLOrF9a1A
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Content-Type: text/javascript; charset=utf-8
+	X-Content-Type-Options: nosniff
+	Content-Security-Policy: script-src 'unsafe-eval' 'self' 'unsafe-inline' https://www.google.com https://apis.google.com https://ssl.gstatic.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://*.youtube.com https://*.google.com https://*.gstatic.com https://youtube.com https://www.youtube.com https://google.com https://*.doubleclick.net https://*.googleapis.com https://www.googleadservices.com https://tpc.googlesyndication.com https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://www-onepick-opensocial.googleusercontent.com;report-uri https://csp.withgoogle.com/csp/youtube_main/allowlist
+	Content-Security-Policy: require-trusted-types-for 'script'
+	Expires: Fri, 13 Mar 2026 10:53:43 GMT
+	Date: Fri, 13 Mar 2026 10:53:43 GMT
+	Cache-Control: private, max-age=0
+	Strict-Transport-Security: max-age=31536000
+	X-Frame-Options: SAMEORIGIN
+	Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+	Cross-Origin-Resource-Policy: cross-origin
+	Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to="youtube_main"
+	Origin-Trial: AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9
+	Origin-Trial: AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+	Origin-Trial: ApTXX1w2dkJZuuxlV9csQYg+9ZVXekg+mOu8mS9vb7/V2oeMLKqGC8blgR6ech+eqbhGAgLKPthyai7z89MdTAgAAACLeyJvcmlnaW4iOiJodHRwczovL3d3dy55b3V0dWJlLmNvbTo0NDMiLCJmZWF0dXJlIjoiRG9jdW1lbnRQb2xpY3lJbmNsdWRlSlNDYWxsU3RhY2tzSW5DcmFzaFJlcG9ydHMiLCJleHBpcnkiOjE3NDk1MTM2MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+	Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+	Vary: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+	Content-Security-Policy-Report-Only: report-uri https://csp.withgoogle.com/csp/youtube_main/strict;base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-JM6oP4lmHm6dHRmd5TYYoA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'
+	Report-To: {"group":"youtube_main","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube_main"}]}
+	P3P: CP="This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=en for more info."
+	Content-Encoding: gzip
+	Server: ESF
+	X-XSS-Protection: 0
+	Set-Cookie: __Secure-YEC=; Domain=.youtube.com; Expires=Sat, 17-Jun-2023 10:53:43 GMT; Path=/; Secure; HttpOnly; SameSite=lax
+	Set-Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; Domain=.youtube.com; Expires=Wed, 09-Sep-2026 10:53:43 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+	Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+	Content-Length: 567
+
+[User=TCP, App=Rave.exe *64, IP=142.251.209.238:443]
+POST /youtubei/v1/browse?prettyPrint=false&alt=json HTTP/1.1
+Host: www.youtube.com
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Content-Type: text/plain;charset=UTF-8
+Cookie: VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgCg%3D%3D; VISITOR_INFO1_LIVE=3l2QaZV0msI; VISITOR_PRIVACY_METADATA=CgJLVxIEGgAgIw%3D%3D; __Secure-ROLLOUT_TOKEN=COPB09mKupuHDRDT2LeWjJKTAxiXlvamuZyTAw%3D%3D; YSC=mPoLOrF9a1A
+Origin: https://www.youtube.com
+Referer: https://www.youtube.com/
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: same-origin
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Storage-Access: active
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+X-Goog-Visitor-Id: CgszbDJRYVpWMG1zSSi22c_NBjIKCgJLVxIEGgAgIw%3D%3D
+X-Origin: https://www.youtube.com
+X-Youtube-Bootstrap-Logged-In: false
+X-Youtube-Client-Name: WEB
+X-Youtube-Client-Version: 2.20250222.10.00
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+Content-Length: 1882
+
+	HTTP/1.1 400 Bad Request
+	Vary: Origin
+	Vary: X-Origin
+	Vary: Referer
+	Content-Type: application/json; charset=UTF-8
+	Content-Encoding: gzip
+	Date: Fri, 13 Mar 2026 10:53:43 GMT
+	Server: scaffolding on HTTPServer2
+	X-XSS-Protection: 0
+	X-Frame-Options: SAMEORIGIN
+	X-Content-Type-Options: nosniff
+	Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+	Content-Length: 173
+
+[User=TCP, App=Rave.exe *64, IP=104.26.13.89:443]
+GET /p6n6gp/3246c8eb-tiny.jpeg HTTP/1.1
+Host: avatars2.prod.hilljam.com
+Connection: keep-alive
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Accept-Language: en-US
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Storage-Access: active
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:43 GMT
+	Content-Type: image/jpeg
+	Connection: keep-alive
+	Server: cloudflare
+	cf-cache-status: HIT
+	Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9z6F4CPF46a%2Fd%2BaI4l27LcTQw9%2FseVo%2FMvLbuusZlVz69qahkdU9mmk8V%2BknNYWJELp7Mv0UCrzWbD5v02Jg%2FSYcxkPuJ7nP5R%2BdI839uslpj%2F0OxVL%2BoA%3D%3D"}]}
+	Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+	Accept-Ranges: bytes
+	Cache-Control: public, max-age=2592000
+	Strict-Transport-Security: max-age=63072000
+	cf-polished: ok, orig_size=3869
+	cf-bgj: csam-hash,h2pri
+	priority: u=5;i,cf-chb=(903;u=5;i=?0)
+	last-modified: Tue, 10 Mar 2026 18:01:31 GMT
+	Age: 233531
+	CF-RAY: 9dba7f1c99664e4e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 3869
+
+[User=TCP, App=Rave.exe *64, IP=142.250.180.22:443]
+GET /vi/PTotFu9NJ6I/maxresdefault.jpg HTTP/1.1
+Host: i.ytimg.com
+Connection: keep-alive
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Accept-Language: en-US
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Storage-Access: active
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+If-None-Match: "1748588180"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 304 Not Modified
+	Date: Fri, 13 Mar 2026 10:39:33 GMT
+	Expires: Fri, 13 Mar 2026 12:39:33 GMT
+	Age: 850
+	ETag: "1748588180"
+	Cache-Control: public, max-age=7200
+	Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+[User=TCP, App=Rave.exe *64, IP=104.26.13.89:443]
+GET /BqZD42/z-sfPMfW0S-Ykg.jpeg HTTP/1.1
+Host: avatars2.prod.hilljam.com
+Connection: keep-alive
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Accept-Language: en-US
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Storage-Access: active
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:44 GMT
+	Content-Type: image/jpeg
+	Connection: keep-alive
+	Server: cloudflare
+	cf-cache-status: HIT
+	Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Bxi3YjZWGE8wDJfSRXVM7prU0j9jJjPzFachYolUv5iwSCtkxZO0WLWuc2zZoNjqWED%2BpiXusdR6QKZ2rMDDP4xTBtMu2qdsFezDu5nOffD%2FovjFpdyQPQ%3D%3D"}]}
+	Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+	Accept-Ranges: bytes
+	Strict-Transport-Security: max-age=63072000
+	cf-polished: ok, orig_size=53344
+	priority: u=5;i,cf-chb=(651;u=5;i=?0)
+	cf-bgj: h2pri,csam-hash
+	last-modified: Fri, 13 Mar 2026 10:50:50 GMT
+	Cache-Control: max-age=604800
+	CF-RAY: 9dba7f1d9ab14e4e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 53344
+
+[User=TCP, App=Rave.exe *64, IP=142.250.180.22:443]
+GET /vi/X_wgYtxNhWw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBndF8YdYt8aktau8vmbdh9bawh-g HTTP/1.1
+Host: i.ytimg.com
+Connection: keep-alive
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Accept-Language: en-US
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Storage-Access: active
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Accept-Ranges: bytes
+	Content-Type: image/webp
+	Access-Control-Allow-Origin: *
+	Cross-Origin-Resource-Policy: cross-origin
+	Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to="youtube"
+	Report-To: {"group":"youtube","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube"}]}
+	Timing-Allow-Origin: *
+	Date: Fri, 13 Mar 2026 10:53:43 GMT
+	Expires: Fri, 13 Mar 2026 12:53:43 GMT
+	Cache-Control: public, max-age=7200
+	ETag: "1760216603"
+	X-Content-Type-Options: nosniff
+	Server: sffe
+	X-XSS-Protection: 0
+	Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+	Content-Length: 14684
+
+[User=TCP, App=Rave.exe *64, IP=104.26.9.82:443]
+GET /dms/ HTTP/1.1
+Host: wallace2.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyMzcyMTY1MyIsImV4cCI6MTc3MzQ4NTYyMywiaWF0IjoxNzczMzk5MjIzLCJpZCI6InJhdmVkZXNrdG9wLTI2YWY0OTVlLWU5NWQtNDJmYy04MmQ3LTFiZGYzNmVmZmE3MyIsImNvdW50cnkiOiJrdyJ9.B0wrQXfwDXNwSq3ZolXnGv6Ne8n_iVkMCjWw1KNhqIc
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: UM4Kso6o1kaL2ltqUi7mOoYvDqcWE/NU2AT5JcumA0g=
+request-ts: 1773399223505
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:44 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	vary: Accept-Encoding
+	Content-Encoding: gzip
+	cf-cache-status: DYNAMIC
+	CF-RAY: 9dba7f1e1e6a353e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 20755
+
+[User=TCP, App=Rave.exe *64, IP=104.26.9.82:443]
+GET /dms/019ce6b5-bd26-7ee5-a9ef-10f955d66677 HTTP/1.1
+Host: wallace2.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyMzcyMTY1MyIsImV4cCI6MTc3MzQ4NTYyMywiaWF0IjoxNzczMzk5MjIzLCJpZCI6InJhdmVkZXNrdG9wLTI2YWY0OTVlLWU5NWQtNDJmYy04MmQ3LTFiZGYzNmVmZmE3MyIsImNvdW50cnkiOiJrdyJ9.B0wrQXfwDXNwSq3ZolXnGv6Ne8n_iVkMCjWw1KNhqIc
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: aIXFJ53HZFn4yzHZvuHDp2kcISf7RRiyF40FN4cwMBs=
+request-ts: 1773399224694
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+
+
+[User=TCP, App=Rave.exe *64, IP=104.26.8.82:443]
+POST /users/list HTTP/1.1
+Host: api.red.wemesh.ca
+Connection: keep-alive
+Accept: */*
+Accept-Language: en-US
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+authorization: bearer 373ada6351c54b7adff0a5b5d472ea41
+client-version: 1.17.11.2.0
+content-type: application/json
+request-hash: +6oKT3V0M00V3uZO4vbdHgLQieLR5p/fM+tYiwbnWoU=
+request-ts: 1773399224695
+sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+wemesh-api-version: 5.0
+wemesh-platform: Desktop
+Accept-Encoding: gzip, deflate
+Content-Length: 6307
+
+	HTTP/1.1 200 OK
+	Date: Fri, 13 Mar 2026 10:53:45 GMT
+	Content-Type: application/json
+	Connection: keep-alive
+	Server: cloudflare
+	x-envoy-upstream-service-time: 465
+	vary: Accept-Encoding
+	cf-cache-status: DYNAMIC
+	Content-Encoding: gzip
+	CF-RAY: 9dba7f229898072e-KWI
+	alt-svc: h3=":443"; ma=86400
+	Content-Length: 36046
+
+[User=TCP, App=Rave.exe *64, IP=129.80.133.179:443]
+POST /api/6/envelope/?sentry_version=7&sentry_key=9b9af35b464a1952c53880f0e2f6f22a&sentry_client=sentry.javascript.electron%2F7.1.0 HTTP/1.1
+Host: analytics.ravetel.com
+Connection: keep-alive
+Content-Type: application/x-sentry-envelope
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+Accept-Language: en-US
+Accept-Encoding: gzip, deflate
+Content-Length: 403
+
+	HTTP/1.1 200 OK
+	Access-Control-Allow-Origin: *
+	Access-Control-Expose-Headers: x-sentry-error,x-sentry-rate-limits,retry-after
+	Alt-Svc: h3=":443"; ma=2592000
+	Content-Type: application/json
+	Cross-Origin-Resource-Policy: cross-origin
+	Date: Fri, 13 Mar 2026 10:53:46 GMT
+	Server: nginx
+	Vary: origin, access-control-request-method, access-control-request-headers
+	Via: 1.1 Caddy
+	Content-Length: 2
+
+[User=TCP, App=Rave.exe *64, IP=129.80.133.179:443]
+POST /api/6/envelope/?sentry_version=7&sentry_key=9b9af35b464a1952c53880f0e2f6f22a&sentry_client=sentry.javascript.electron%2F7.1.0 HTTP/1.1
+Host: analytics.ravetel.com
+Connection: keep-alive
+Content-Type: application/x-sentry-envelope
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Rave/1.17.11 Chrome/142.0.7444.59 Rave/1.17.11 Safari/537.36
+Accept-Language: en-US
+Accept-Encoding: gzip, deflate
+Content-Length: 5640
+
+
